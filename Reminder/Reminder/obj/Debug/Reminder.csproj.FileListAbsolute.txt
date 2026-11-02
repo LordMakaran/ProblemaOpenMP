@@ -1,0 +1,10 @@
+D:\Visual studio Project\Reminder\Reminder\bin\Debug\Reminder.exe.config
+D:\Visual studio Project\Reminder\Reminder\bin\Debug\Reminder.exe
+D:\Visual studio Project\Reminder\Reminder\bin\Debug\Reminder.pdb
+D:\Visual studio Project\Reminder\Reminder\obj\Debug\Reminder.csproj.AssemblyReference.cache
+D:\Visual studio Project\Reminder\Reminder\obj\Debug\Reminder.Form1.resources
+D:\Visual studio Project\Reminder\Reminder\obj\Debug\Reminder.Properties.Resources.resources
+D:\Visual studio Project\Reminder\Reminder\obj\Debug\Reminder.csproj.GenerateResource.cache
+D:\Visual studio Project\Reminder\Reminder\obj\Debug\Reminder.csproj.CoreCompileInputs.cache
+D:\Visual studio Project\Reminder\Reminder\obj\Debug\Reminder.exe
+D:\Visual studio Project\Reminder\Reminder\obj\Debug\Reminder.pdb
