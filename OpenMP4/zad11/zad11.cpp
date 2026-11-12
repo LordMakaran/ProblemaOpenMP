@@ -7,36 +7,38 @@
 int main()
 {
     setlocale(LC_ALL, "Russian");
-    const int n = 1000000;
+    const int N = 100000;
 
-    std::vector<int> v(n);
-    for (int i = 0; i < n; ++i) {
-        v[i] = (i * 37 % 100000) - 50000;
+    std::vector<double> a(N);
+
+    for (int i = 0; i < N; i++) {
+        a[i] = i * 0.5;
     }
 
-    int maxv = std::numeric_limits<int>::min();
+    // Инициализируем минимально возможным значением
+    double maxval = -std::numeric_limits<double>::max();
 
 #pragma omp parallel
     {
-        int local_max = std::numeric_limits<int>::min();
+        // Локальный максимум для каждого потока
+        double local_max = -std::numeric_limits<double>::max();
 
 #pragma omp for schedule(static)
-        for (int i = 0; i < n; ++i) {
-            if (v[i] > local_max) {
-                local_max = v[i];
+        for (int i = 0; i < N; i++) {
+            if (a[i] > local_max) {
+                local_max = a[i];
             }
         }
 
+        // Безопасно обновляем глобальный максимум
 #pragma omp critical
         {
-            if (local_max > maxv) {
-                maxv = local_max;
+            if (local_max > maxval) {
+                maxval = local_max;
             }
         }
     }
 
-    std::cout << "n = " << n << "\n";
-    std::cout << "max = " << maxv << "\n";
-
+    std::cout << "Максимальное значение = " << maxval << "\n";
     return 0;
 }

@@ -6,19 +6,9 @@ int main() {
     setlocale(LC_ALL, "Russian");
 #pragma omp parallel
     {
-        int id = omp_get_thread_num();
-        int T = omp_get_num_threads();
-#pragma omp critical
-        std::cout << "Область 1: id=" << id << ", всего нитей=" << T << "\n";
+        int tid = omp_get_thread_num();
+        int nt = omp_get_num_threads();
+        printf("Нить %d из %d\n", tid, nt);
     }
-
-#pragma omp parallel
-    {
-        int id = omp_get_thread_num();
-        int T = omp_get_num_threads();
-#pragma omp critical
-        std::cout << "Область 2: id=" << id << ", всего нитей=" << T << "\n";
-    }
-
     return 0;
 }

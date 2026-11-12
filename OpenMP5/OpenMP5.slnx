@@ -1,0 +1,10 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="OpenMP5/OpenMP5.vcxproj" Id="7e8f6249-7510-44c0-9c42-0695777e49dc" />
+  <Project Path="zad7/zad7.vcxproj" Id="70cae3b0-d7e4-4dd3-915c-b5313510a4ea" />
+  <Project Path="zad8/zad8.vcxproj" Id="00fa976f-0abe-4854-9cfa-89bb9765334b" />
+  <Project Path="zad9/zad9.vcxproj" Id="837f5d93-1dc2-488a-8869-15a3f0447c41" />
+</Solution>

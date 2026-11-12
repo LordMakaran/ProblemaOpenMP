@@ -3,15 +3,15 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="OpenMP4/OpenMP4.vcxproj" />
-  <Project Path="zad10/zad10.vcxproj" />
-  <Project Path="zad11/zad11.vcxproj" />
-  <Project Path="zad2/zad2.vcxproj" />
-  <Project Path="zad3/zad3.vcxproj" />
-  <Project Path="zad4/zad4.vcxproj" />
-  <Project Path="zad5/zad5.vcxproj" />
-  <Project Path="zad6/zad6.vcxproj" />
-  <Project Path="zad7/zad7.vcxproj" />
-  <Project Path="zad8/zad8.vcxproj" />
-  <Project Path="zad9/zad9.vcxproj" />
+  <Project Path="OpenMP4/OpenMP4.vcxproj" Id="9aaa5e97-fb82-4d97-9392-a053bf13d33c" />
+  <Project Path="zad10/zad10.vcxproj" Id="d8f432f2-4144-45bf-8b50-972f4458aba2" />
+  <Project Path="zad11/zad11.vcxproj" Id="e7409d15-261b-4085-9dac-49305f9f8d82" />
+  <Project Path="zad2/zad2.vcxproj" Id="77e6b3ee-71d4-47f1-bd41-f27e04585bbd" />
+  <Project Path="zad3/zad3.vcxproj" Id="e261575e-ffb4-4ec2-8375-280a6d20562f" />
+  <Project Path="zad4/zad4.vcxproj" Id="383f2e6b-e398-4bdb-b23e-a26da1c153ca" />
+  <Project Path="zad5/zad5.vcxproj" Id="b451a734-8fe3-47a0-a23f-6be0df1354de" />
+  <Project Path="zad6/zad6.vcxproj" Id="9949a6c1-21c1-4e31-8d13-65a4a1fbca37" />
+  <Project Path="zad7/zad7.vcxproj" Id="03e35ee8-5295-403f-9dcd-ad6503c8065c" />
+  <Project Path="zad8/zad8.vcxproj" Id="c4af00fe-bc63-41c3-b31a-5892064bc417" />
+  <Project Path="zad9/zad9.vcxproj" Id="6b34b8c6-8e7a-4178-8da0-2b5985f926ff" />
 </Solution>

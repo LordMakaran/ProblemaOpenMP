@@ -3,17 +3,14 @@
 #include <clocale> 
 
 void section0() {
-#pragma omp critical
     std::cout << "section0, нить " << omp_get_thread_num() << "\n";
 }
 
 void section1() {
-#pragma omp critical
     std::cout << "section1, нить " << omp_get_thread_num() << "\n";
 }
 
 void section2() {
-#pragma omp critical
     std::cout << "section2, нить " << omp_get_thread_num() << "\n";
 }
 

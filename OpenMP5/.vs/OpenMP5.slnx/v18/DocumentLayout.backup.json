@@ -1,0 +1,92 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Visual studio Project\\OpenMP5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{70CAE3B0-D7E4-4DD3-915C-B5313510A4EA}|zad7\\zad7.vcxproj|D:\\Visual studio Project\\OpenMP5\\zad7\\zad7.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{70CAE3B0-D7E4-4DD3-915C-B5313510A4EA}|zad7\\zad7.vcxproj|solutionrelative:zad7\\zad7.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{837F5D93-1DC2-488A-8869-15A3F0447C41}|zad9\\zad9.vcxproj|D:\\Visual studio Project\\OpenMP5\\zad9\\zad9.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{837F5D93-1DC2-488A-8869-15A3F0447C41}|zad9\\zad9.vcxproj|solutionrelative:zad9\\zad9.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00FA976F-0ABE-4854-9CFA-89BB9765334B}|zad8\\zad8.vcxproj|D:\\Visual studio Project\\OpenMP5\\zad8\\zad8.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{00FA976F-0ABE-4854-9CFA-89BB9765334B}|zad8\\zad8.vcxproj|solutionrelative:zad8\\zad8.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E8F6249-7510-44C0-9C42-0695777E49DC}|OpenMP5\\OpenMP5.vcxproj|D:\\Visual studio Project\\OpenMP5\\OpenMP5\\OpenMP5.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7E8F6249-7510-44C0-9C42-0695777E49DC}|OpenMP5\\OpenMP5.vcxproj|solutionrelative:OpenMP5\\OpenMP5.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "zad9.cpp",
+              "DocumentMoniker": "D:\\Visual studio Project\\OpenMP5\\zad9\\zad9.cpp",
+              "RelativeDocumentMoniker": "zad9\\zad9.cpp",
+              "ToolTip": "D:\\Visual studio Project\\OpenMP5\\zad9\\zad9.cpp",
+              "RelativeToolTip": "zad9\\zad9.cpp",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-12T16:25:08.8Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "zad8.cpp",
+              "DocumentMoniker": "D:\\Visual studio Project\\OpenMP5\\zad8\\zad8.cpp",
+              "RelativeDocumentMoniker": "zad8\\zad8.cpp",
+              "ToolTip": "D:\\Visual studio Project\\OpenMP5\\zad8\\zad8.cpp",
+              "RelativeToolTip": "zad8\\zad8.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-12T16:24:58.48Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "zad7.cpp",
+              "DocumentMoniker": "D:\\Visual studio Project\\OpenMP5\\zad7\\zad7.cpp",
+              "RelativeDocumentMoniker": "zad7\\zad7.cpp",
+              "ToolTip": "D:\\Visual studio Project\\OpenMP5\\zad7\\zad7.cpp*",
+              "RelativeToolTip": "zad7\\zad7.cpp*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-12T16:24:41.495Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OpenMP5.cpp",
+              "DocumentMoniker": "D:\\Visual studio Project\\OpenMP5\\OpenMP5\\OpenMP5.cpp",
+              "RelativeDocumentMoniker": "OpenMP5\\OpenMP5.cpp",
+              "ToolTip": "D:\\Visual studio Project\\OpenMP5\\OpenMP5\\OpenMP5.cpp",
+              "RelativeToolTip": "OpenMP5\\OpenMP5.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-12T15:45:37.117Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
